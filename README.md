@@ -46,3 +46,31 @@ An Agentic AI system that integrates **Human Activity Recognition (HAR)**, **Fal
    cd Project_Implementation
    streamlit run app.py
    ```
+
+## 📊 Dataset Setup & Structure
+
+The models are trained and evaluated using the **RADHOME (Radar-based Human Activity Dataset in Home Environments)** dataset, which contains mmWave radar spectrograms for activity transitions.
+
+### 1. Download the Dataset
+You can download the dataset from Mendeley Data or Kaggle:
+*   **Mendeley Data Link**: [RADHOME Dataset (DOI: 10.17632/8dgmsnp9ph.2)](https://doi.org/10.17632/8dgmsnp9ph.2)
+*   **Kaggle Datasets**: Search for `RADHOME` or use the Kaggle CLI:
+    ```bash
+    kaggle datasets download -d <username>/radhome-dataset
+    ```
+
+### 2. Extract and Place the Files
+Extract the downloaded zip file and place the processed `RadHar` folder inside the `Project_Implementation/` directory.
+
+The folder structure should look like this:
+```text
+Project_Implementation/
+└── RadHar/
+    ├── Falling to waving for help/
+    ├── Sitting down to drinking water/
+    ├── Sitting down to stretching/
+    ├── Sitting down to walking/
+    ├── Walking to falling/
+    └── Walking to picking up things/
+```
+
