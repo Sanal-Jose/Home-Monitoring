@@ -45,3 +45,7 @@ Project_Implementation/time_based_report.txt
 Project_Implementation/radar_full_evaluation_report.csv
 Project_Implementation/radar_full_evaluation_report.json
 Project_Implementation/radar_test_outputs.json
+
+# Backup/Copy files
+Project_Implementation/*copy*
+
