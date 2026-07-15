@@ -1,0 +1,47 @@
+# OS-specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python virtual environment and caching
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+radar_env/
+
+# Deep Learning weights/checkpoints (large files)
+*.pth
+*.pt
+*.bin
+*.h5
+
+# Datasets
+Dataset/
+RadHar/
+archive/
+
+# Literature & PDF references
+Literature/
+*.pdf
+*.docx
+*.pages
+*.numbers
+*.key
+
+# Temporary/Output evaluation files
+Project_Implementation/alerts_log.csv
+Project_Implementation/behaviour_timeline.csv
+Project_Implementation/full_session_report.txt
+Project_Implementation/range_based_report.txt
+Project_Implementation/time_based_report.txt
+Project_Implementation/radar_full_evaluation_report.csv
+Project_Implementation/radar_full_evaluation_report.json
+Project_Implementation/radar_test_outputs.json

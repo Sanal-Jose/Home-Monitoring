@@ -1,0 +1,48 @@
+# Agentic AI for mmWave Radar-Based Home Monitoring
+
+An Agentic AI system that integrates **Human Activity Recognition (HAR)**, **Fall Detection**, and **Caregiver Communication** using mmWave Radar. This project processes radar signals, classifies human activities/transitions, runs a rule-based reasoning agent to assess risks, and automatically generates structured session reports.
+
+## 🚀 Key Features
+- **Deep Learning Classifier**: Temporal and CNN-based modeling of mmWave radar signals to distinguish activities (e.g., sitting down, walking, falling, stretching).
+- **Agentic Reasoning (`HomeCareAgent`)**: A logic engine that processes classification semantics to calculate real-time risk scores and triggers alerts.
+- **Transition Anomaly Detection**: Monitors transitions between states to identify sudden or unexpected behaviors (e.g., walking immediately followed by a fall).
+- **Streamlit Dashboard**: Interactive UI visualizing model accuracy, behaviour analytics, timeline events, and automated narrative reports.
+
+## 📂 Repository Structure
+```text
+├── Project_Implementation/
+│   ├── app.py                # Streamlit Dashboard UI
+│   ├── mmWave.ipynb          # Model Training and Evaluation Notebook
+│   └── pipeline/             # Agentic AI reasoning & analytics engine
+│       ├── agent.py          # HomeCareAgent logic
+│       ├── risk_engine.py    # Risk Assessment engine
+│       ├── alert_engine.py   # Caregiver Alert generator
+│       ├── semantic_mapper.py# Label-to-semantic mapper
+│       └── transition_analyzer.py # Computes transition probabilities
+└── README.md
+```
+
+## 🛠️ Getting Started
+
+### Prerequisites
+- Python 3.8+
+- PyTorch
+- Streamlit
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone <your-repository-url>
+   cd mmwave-home-monitoring
+   ```
+
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Run the Streamlit Dashboard:
+   ```bash
+   cd Project_Implementation
+   streamlit run app.py
+   ```
